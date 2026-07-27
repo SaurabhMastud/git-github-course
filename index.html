@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Git &amp; GitHub Mastery — Interactive Course</title>
+  <meta name="description" content="Learn Git and GitHub from the basics to mastery with narrated visualizations and an in-browser practice sandbox." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👾</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <nav class="sidebar" id="sidebar"></nav>
+    <main class="main" id="main">
+      <div class="topbar">
+        <div id="topbar-left"></div>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <div class="progress-pill">
+            <span style="font-size:0.8rem; color:var(--text-muted); font-weight:700;">Course progress</span>
+            <div class="progress-track"><div class="progress-fill" id="global-progress-fill" style="width:0%"></div></div>
+            <span id="global-progress-text" style="font-size:0.8rem; font-weight:700;">0%</span>
+          </div>
+          <button class="theme-toggle" id="theme-toggle" title="Toggle theme">🌓</button>
+        </div>
+      </div>
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <script src="js/db.js"></script>
+  <script src="js/curriculum.js"></script>
+  <script src="js/gitEngine.js"></script>
+  <script src="js/graphRenderer.js"></script>
+  <script src="js/narrator.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="chapters/data/registry.js"></script>
+  <script src="chapters/data/module1.js"></script>
+  <script src="chapters/data/module2.js"></script>
+  <script src="chapters/data/module3.js"></script>
+  <script src="chapters/data/module4.js"></script>
+  <script src="chapters/data/module5.js"></script>
+  <script src="chapters/data/module6.js"></script>
+  <script src="chapters/data/module7.js"></script>
+  <script src="chapters/data/module8.js"></script>
+  <script src="chapters/data/exam.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
